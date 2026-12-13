@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/ayushchaudhary-2005/DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1143-longest-common-subsequence](https://github.com/ayushchaudhary-2005/DSA/tree/master/1143-longest-common-subsequence) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ayushchaudhary-2005/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/ayushchaudhary-2005/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1869-longer-contiguous-segments-of-ones-than-zeros](https://github.com/ayushchaudhary-2005/DSA/tree/master/1869-longer-contiguous-segments-of-ones-than-zeros) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayushchaudhary-2005/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/ayushchaudhary-2005/DSA/tree/master/2414-length-of-the-longest-alphabetical-continuous-substring) |
