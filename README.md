@@ -549,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/ayushchaudhary-2005/DSA/tree/master/0785-is-graph-bipartite) |
+| [1791-find-center-of-star-graph](https://github.com/ayushchaudhary-2005/DSA/tree/master/1791-find-center-of-star-graph) |
 | [2050-parallel-courses-iii](https://github.com/ayushchaudhary-2005/DSA/tree/master/2050-parallel-courses-iii) |
 | [2374-node-with-highest-edge-score](https://github.com/ayushchaudhary-2005/DSA/tree/master/2374-node-with-highest-edge-score) |
 ## Graph Coloring
